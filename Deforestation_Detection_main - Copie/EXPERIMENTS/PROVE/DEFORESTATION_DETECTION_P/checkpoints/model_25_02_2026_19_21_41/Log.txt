@@ -1,0 +1,72 @@
+--------------------------------------------------
+Epoch 0/10
+Training...
+Task Classification results:
+epoch 0 average loss: 0.0500 accuracy: 98.87 precision: 97.20 recall: 99.20 F1-Score: 98.17 mIoU: 96.42
+Validating...
+epoch 0 average loss: 0.1085 accuracy: 98.12 precision: 97.01 recall: 96.89 F1-Score: 96.95 mIoU: 94.14
+Best model saved with F1 score:  96.95
+--------------------------------------------------
+Epoch 1/10
+Training...
+Task Classification results:
+epoch 1 average loss: 0.0265 accuracy: 99.63 precision: 99.06 recall: 99.72 F1-Score: 99.38 mIoU: 98.78
+Validating...
+epoch 1 average loss: 0.1190 accuracy: 98.00 precision: 97.41 recall: 96.06 F1-Score: 96.72 mIoU: 93.72
+--------------------------------------------------
+Epoch 2/10
+Training...
+Task Classification results:
+epoch 2 average loss: 0.0167 accuracy: 99.82 precision: 99.54 recall: 99.87 F1-Score: 99.70 mIoU: 99.41
+Validating...
+epoch 2 average loss: 0.2057 accuracy: 96.92 precision: 97.41 recall: 92.53 F1-Score: 94.74 mIoU: 90.20
+--------------------------------------------------
+Epoch 3/10
+Training...
+Task Classification results:
+epoch 3 average loss: 0.0116 accuracy: 99.89 precision: 99.72 recall: 99.93 F1-Score: 99.82 mIoU: 99.65
+Validating...
+epoch 3 average loss: 0.0831 accuracy: 98.52 precision: 97.74 recall: 97.46 F1-Score: 97.60 mIoU: 95.35
+Best model saved with F1 score:  97.60
+--------------------------------------------------
+Epoch 4/10
+Training...
+Task Classification results:
+epoch 4 average loss: 0.0089 accuracy: 99.93 precision: 99.82 recall: 99.95 F1-Score: 99.89 mIoU: 99.77
+Validating...
+epoch 4 average loss: 0.1274 accuracy: 98.05 precision: 97.93 recall: 95.68 F1-Score: 96.76 mIoU: 93.80
+--------------------------------------------------
+Epoch 5/10
+Training...
+Task Classification results:
+epoch 5 average loss: 0.0072 accuracy: 99.95 precision: 99.88 recall: 99.97 F1-Score: 99.92 mIoU: 99.84
+Validating...
+epoch 5 average loss: 0.1438 accuracy: 98.07 precision: 97.58 recall: 96.11 F1-Score: 96.83 mIoU: 93.92
+--------------------------------------------------
+Epoch 6/10
+Training...
+Task Classification results:
+epoch 6 average loss: 0.0065 accuracy: 99.96 precision: 99.89 recall: 99.97 F1-Score: 99.93 mIoU: 99.86
+Validating...
+epoch 6 average loss: 0.1413 accuracy: 97.99 precision: 98.20 recall: 95.25 F1-Score: 96.64 mIoU: 93.58
+--------------------------------------------------
+Epoch 7/10
+Training...
+Task Classification results:
+epoch 7 average loss: 0.0052 accuracy: 99.98 precision: 99.94 recall: 99.98 F1-Score: 99.96 mIoU: 99.92
+Validating...
+epoch 7 average loss: 0.1306 accuracy: 98.15 precision: 98.19 recall: 95.77 F1-Score: 96.93 mIoU: 94.11
+--------------------------------------------------
+Epoch 8/10
+Training...
+Task Classification results:
+epoch 8 average loss: 0.0052 accuracy: 99.98 precision: 99.94 recall: 99.99 F1-Score: 99.96 mIoU: 99.93
+Validating...
+epoch 8 average loss: 0.1052 accuracy: 98.34 precision: 97.98 recall: 96.62 F1-Score: 97.28 mIoU: 94.76
+--------------------------------------------------
+Epoch 9/10
+Training...
+Task Classification results:
+epoch 9 average loss: 0.0049 accuracy: 99.98 precision: 99.95 recall: 99.99 F1-Score: 99.97 mIoU: 99.94
+Validating...
+epoch 9 average loss: 0.1136 accuracy: 98.39 precision: 98.18 recall: 96.55 F1-Score: 97.34 mIoU: 94.87
